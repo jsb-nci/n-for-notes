@@ -1,6 +1,5 @@
 import org.gradle.kotlin.dsl.libs
 import org.gradle.kotlin.dsl.testImplementation
-import org.jetbrains.kotlin.gradle.tasks.KotlinCompilerExecutionStrategy
 
 plugins {
     alias(libs.plugins.android.application)
@@ -12,7 +11,7 @@ plugins {
 
 android {
     namespace = "com.example.nfornotes"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.example.nfornotes"
@@ -109,7 +108,4 @@ dependencies {
     androidTestImplementation(platform(libs.compose.bom))
     androidTestImplementation(libs.compose.ui.test.junit4)
     debugImplementation(libs.compose.ui.test.manifest)
-
-
-
 }
